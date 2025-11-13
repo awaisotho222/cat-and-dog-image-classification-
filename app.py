@@ -244,7 +244,7 @@ col_footer1, col_footer2, col_footer3 = st.columns([1, 2, 1])
 with col_footer2:
     st.markdown("""
     <div style='text-align: center; color: #7b7b9b; padding: 1rem;'>
-        <p style='font-size: 0.9rem;'>⚡ Powered by TensorFlow & MobileNetV2</p>
+        <p style='font-size: 0.9rem;'>⚡ Powered by Otho dev </p>
         <p style='font-size: 0.8rem; color: #5a5a7a;'>Deep Learning • Image Classification • Real-time Inference</p>
     </div>
     """, unsafe_allow_html=True)
